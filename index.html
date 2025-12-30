@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI ve Görsel Sanatlar: 10 Adımda Hayvan Çiz</title>
+  <style>
+    body{margin:0; font-family: Arial, sans-serif; background:#f6fbff; color:#0f172a;}
+    .wrap{max-width:1020px; margin:0 auto; padding:18px;}
+    header{background:#fff; border:2px solid #e2e8f0; border-radius:16px; padding:14px; margin-bottom:14px;}
+    h1{margin:0; font-size:22px}
+    .sub{margin:6px 0 0; color:#475569; line-height:1.4; font-size:14px}
+
+    .grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px;}
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr;} }
+
+    .card{background:#fff; border:2px solid #e2e8f0; border-radius:16px; padding:12px;}
+    .top{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:10px;}
+    .tag{font-size:12px; background:#eff6ff; border:1px dashed #93c5fd; color:#1d4ed8; padding:6px 10px; border-radius:999px;}
+    .canvasBox{border:2px dashed #cbd5e1; border-radius:14px; background:#f8fafc; display:grid; place-items:center; padding:8px;}
+    svg{width:100%; height:auto; max-width:360px;}
+    .btns{display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; align-items:center;}
+    button{border:2px solid #cbd5e1; background:#f8fafc; padding:10px 12px; border-radius:14px; cursor:pointer; font-size:14px; font-weight:700;}
+    button:hover{background:#eef2ff}
+    .primary{background:#ffb703; border-color:#f59e0b;}
+    .pill{background:#0ea5e9; color:#fff; padding:7px 10px; border-radius:999px; font-weight:800; font-size:12px;}
+    .note{margin-top:8px; color:#475569; font-size:13px; line-height:1.35;}
+
+    /* çizgi stili */
+    .stroke{stroke:#0f172a; stroke-linecap:round; stroke-linejoin:round;}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎨 Yapay Zekâ ve Görsel Sanatlar — 10 Adımda Çizim (Web 2.0)</h1>
+    <div class="sub">
+      <b>G.6.2.1</b>: Görsel tasarım çalışmaları yapar. &nbsp;|&nbsp;
+      <b>G.6.3.1</b>: Sanat ve teknolojinin ilişkisini fark eder.<br/>
+      ✨ Her “Biraz Daha Çiz!” tıklaması = AI’nin verdiği yeni bir çizim ipucu gibi düşün!
+    </div>
+  </header>
+
+  <div class="grid">
+    <!-- KEDİ -->
+    <section class="card">
+      <div class="top">
+        <div><b>🐱 Kedi</b></div>
+        <div class="tag">10 adım • biraz daha detay</div>
+      </div>
+
+      <div class="canvasBox">
+        <svg viewBox="0 0 220 220" aria-label="Kedi çizimi">
+          <!-- 1: kafa -->
+          <circle class="kedi s1 stroke" cx="110" cy="120" r="58" fill="none" stroke-width="6"/>
+
+          <!-- 2: kulaklar -->
+          <path class="kedi s2 stroke" d="M75 90 L58 45 L96 70 Z" fill="none" stroke-width="6"/>
+          <path class="kedi s2 stroke" d="M145 90 L162 45 L124 70 Z" fill="none" stroke-width="6"/>
+
+          <!-- 3: kulak içi -->
+          <path class="kedi s3" d="M76 86 L66 58 L88 73 Z" fill="#ffd6e7" opacity="0.8"/>
+          <path class="kedi s3" d="M144 86 L154 58 L132 73 Z" fill="#ffd6e7" opacity="0.8"/>
+
+          <!-- 4: gözler -->
+          <ellipse class="kedi s4" cx="92" cy="120" rx="7" ry="9" fill="#0f172a"/>
+          <ellipse class="kedi s4" cx="128" cy="120" rx="7" ry="9" fill="#0f172a"/>
+
+          <!-- 5: göz parıltısı -->
+          <circle class="kedi s5" cx="90" cy="117" r="2" fill="#fff"/>
+          <circle class="kedi s5" cx="126" cy="117" r="2" fill="#fff"/>
+
+          <!-- 6: burun -->
+          <path class="kedi s6" d="M110 133 L101 142 L119 142 Z" fill="#0f172a"/>
+
+          <!-- 7: ağız -->
+          <path class="kedi s7 stroke" d="M110 142 C100 150, 92 150, 85 146" fill="none" stroke-width="5"/>
+          <path class="kedi s7 stroke" d="M110 142 C120 150, 128 150, 135 146" fill="none" stroke-width="5"/>
+
+          <!-- 8: bıyıklar -->
+          <path class="kedi s8 stroke" d="M72 140 L28 132" fill="none" stroke-width="4"/>
+          <path class="kedi s8 stroke" d="M72 150 L26 150" fill="none" stroke-width="4"/>
+          <path class="kedi s8 stroke" d="M72 160 L30 172" fill="none" stroke-width="4"/>
+          <path class="kedi s8 stroke" d="M148 140 L192 132" fill="none" stroke-width="4"/>
+          <path class="kedi s8 stroke" d="M148 150 L194 150" fill="none" stroke-width="4"/>
+          <path class="kedi s8 stroke" d="M148 160 L190 172" fill="none" stroke-width="4"/>
+
+          <!-- 9: kaş/ifade -->
+          <path class="kedi s9 stroke" d="M82 108 C90 102, 98 102, 106 108" fill="none" stroke-width="4"/>
+          <path class="kedi s9 stroke" d="M114 108 C122 102, 130 102, 138 108" fill="none" stroke-width="4"/>
+
+          <!-- 10: pati (küçük detay) -->
+          <path class="kedi s10 stroke" d="M90 188 C92 175, 104 175, 106 188" fill="none" stroke-width="5"/>
+          <path class="kedi s10 stroke" d="M114 188 C116 175, 128 175, 130 188" fill="none" stroke-width="5"/>
+        </svg>
+      </div>
+
+      <div class="btns">
+        <button class="primary" onclick="nextStep('kedi')">✏️ Biraz Daha Çiz!</button>
+        <button onclick="resetAnimal('kedi')">🔄 Baştan</button>
+        <span class="pill" id="kediStep">Adım: 0/10</span>
+      </div>
+      <div class="note">İpucu: 10. adımda küçük “pati” detayı gelir 😺</div>
+    </section>
+
+    <!-- KÖPEK -->
+    <section class="card">
+      <div class="top">
+        <div><b>🐶 Köpek</b></div>
+        <div class="tag">10 adım • biraz daha detay</div>
+      </div>
+
+      <div class="canvasBox">
+        <svg viewBox="0 0 220 220" aria-label="Köpek çizimi">
+          <!-- 1: kafa -->
+          <circle class="kopek s1 stroke" cx="110" cy="120" r="58" fill="none" stroke-width="6"/>
+
+          <!-- 2: kulaklar -->
+          <path class="kopek s2 stroke" d="M72 105 C45 112, 45 160, 78 166" fill="none" stroke-width="6"/>
+          <path class="kopek s2 stroke" d="M148 105 C175 112, 175 160, 142 166" fill="none" stroke-width="6"/>
+
+          <!-- 3: kulak içi -->
+          <path class="kopek s3" d="M74 112 C56 120, 56 150, 78 154" fill="none" stroke="#fb7185" stroke-width="4" opacity="0.8"/>
+          <path class="kopek s3" d="M146 112 C164 120, 164 150, 142 154" fill="none" stroke="#fb7185" stroke-width="4" opacity="0.8"/>
+
+          <!-- 4: gözler -->
+          <circle class="kopek s4" cx="92" cy="120" r="7" fill="#0f172a"/>
+          <circle class="kopek s4" cx="128" cy="120" r="7" fill="#0f172a"/>
+
+          <!-- 5: göz parıltısı -->
+          <circle class="kopek s5" cx="90" cy="118" r="2" fill="#fff"/>
+          <circle class="kopek s5" cx="126" cy="118" r="2" fill="#fff"/>
+
+          <!-- 6: burun -->
+          <ellipse class="kopek s6" cx="110" cy="140" rx="12" ry="10" fill="#0f172a"/>
+
+          <!-- 7: ağız -->
+          <path class="kopek s7 stroke" d="M110 150 C98 162, 84 166, 74 160" fill="none" stroke-width="5"/>
+          <path class="kopek s7 stroke" d="M110 150 C122 162, 136 166, 146 160" fill="none" stroke-width="5"/>
+
+          <!-- 8: dil -->
+          <path class="kopek s8" d="M100 158 C98 180, 122 180, 120 158" fill="#fb7185" stroke="#0f172a" stroke-width="4"/>
+
+          <!-- 9: yanak/benek -->
+          <circle class="kopek s9" cx="80" cy="145" r="10" fill="#fde68a" opacity="0.9"/>
+          <circle class="kopek s9" cx="140" cy="145" r="10" fill="#fde68a" opacity="0.9"/>
+
+          <!-- 10: tasma -->
+          <path class="kopek s10 stroke" d="M70 178 C95 195, 125 195, 150 178" fill="none" stroke-width="7"/>
+          <circle class="kopek s10" cx="110" cy="190" r="6" fill="#ffb703" stroke="#0f172a" stroke-width="3"/>
+        </svg>
+      </div>
+
+      <div class="btns">
+        <button class="primary" onclick="nextStep('kopek')">✏️ Biraz Daha Çiz!</button>
+        <button onclick="resetAnimal('kopek')">🔄 Baştan</button>
+        <span class="pill" id="kopekStep">Adım: 0/10</span>
+      </div>
+      <div class="note">10. adımda “tasma” detayı gelir 🐾</div>
+    </section>
+
+    <!-- BALIK -->
+    <section class="card">
+      <div class="top">
+        <div><b>🐟 Balık</b></div>
+        <div class="tag">10 adım • daha düzgün balık</div>
+      </div>
+
+      <div class="canvasBox">
+        <svg viewBox="0 0 260 200" aria-label="Balık çizimi">
+          <!-- 1: gövde -->
+          <ellipse class="balik s1 stroke" cx="120" cy="105" rx="80" ry="45" fill="none" stroke-width="6"/>
+
+          <!-- 2: kuyruk -->
+          <path class="balik s2 stroke" d="M190 105 L245 70 L245 140 Z" fill="none" stroke-width="6"/>
+
+          <!-- 3: kuyruk çizgileri -->
+          <path class="balik s3 stroke" d="M215 105 L245 85" fill="none" stroke-width="4"/>
+          <path class="balik s3 stroke" d="M215 105 L245 125" fill="none" stroke-width="4"/>
+
+          <!-- 4: üst yüzgeç -->
+          <path class="balik s4" d="M120 60 C105 40, 140 40, 155 60" fill="#a7f3d0" stroke="#0f172a" stroke-width="5"/>
+
+          <!-- 5: alt yüzgeç -->
+          <path class="balik s5" d="M125 150 C110 170, 145 170, 160 150" fill="#a7f3d0" stroke="#0f172a" stroke-width="5"/>
+
+          <!-- 6: göz (hata düzeltilmiş: fill=\"#fff\" yok!) -->
+          <circle class="balik s6" cx="70" cy="95" r="9" fill="#0f172a"/>
+          <circle class="balik s6" cx="67" cy="92" r="3" fill="#fff"/>
+
+          <!-- 7: ağız -->
+          <path class="balik s7 stroke" d="M40 110 C30 104, 30 116, 40 110" fill="none" stroke-width="5"/>
+
+          <!-- 8: solungaç -->
+          <path class="balik s8 stroke" d="M95 105 C88 88, 88 122, 95 105" fill="none" stroke-width="4"/>
+          <path class="balik s8 stroke" d="M105 105 C98 90, 98 120, 105 105" fill="none" stroke-width="3"/>
+
+          <!-- 9: yan yüzgeç -->
+          <path class="balik s9" d="M135 105 C120 90, 155 90, 160 105 C155 120, 120 120, 135 105 Z"
+                fill="#93c5fd" stroke="#0f172a" stroke-width="5"/>
+
+          <!-- 10: pullar (biraz detay) -->
+          <path class="balik s10 stroke" d="M110 85 Q125 95 110 105" fill="none" stroke-width="2.5"/>
+          <path class="balik s10 stroke" d="M135 85 Q150 95 135 105" fill="none" stroke-width="2.5"/>
+          <path class="balik s10 stroke" d="M160 85 Q175 95 160 105" fill="none" stroke-width="2.5"/>
+
+          <path class="balik s10 stroke" d="M110 105 Q125 115 110 125" fill="none" stroke-width="2.5"/>
+          <path class="balik s10 stroke" d="M135 105 Q150 115 135 125" fill="none" stroke-width="2.5"/>
+          <path class="balik s10 stroke" d="M160 105 Q175 115 160 125" fill="none" stroke-width="2.5"/>
+        </svg>
+      </div>
+
+      <div class="btns">
+        <button class="primary" onclick="nextStep('balik')">✏️ Biraz Daha Çiz!</button>
+        <button onclick="resetAnimal('balik')">🔄 Baştan</button>
+        <span class="pill" id="balikStep">Adım: 0/10</span>
+      </div>
+
+      <div class="note">Balıkta 10. adımda pullar eklenir 🫧</div>
+    </section>
+  </div>
+</div>
+
+<script>
+  // En az 10 adım istendi
+  const MAX_STEP = 10;
+
+  const state = { kedi: 0, kopek: 0, balik: 0 };
+
+  function applyVisibility(animal){
+    const step = state[animal];
+    for(let s=1; s<=MAX_STEP; s++){
+      document.querySelectorAll(`.${animal}.s${s}`).forEach(el=>{
+        el.style.display = (s <= step) ? "" : "none";
+      });
+    }
+    const pill = document.getElementById(`${animal}Step`);
+    pill.textContent = `Adım: ${step}/${MAX_STEP}`;
+  }
+
+  function nextStep(animal){
+    if(state[animal] < MAX_STEP) state[animal]++;
+    applyVisibility(animal);
+  }
+
+  function resetAnimal(animal){
+    state[animal] = 0;
+    applyVisibility(animal);
+  }
+
+  ["kedi","kopek","balik"].forEach(a => applyVisibility(a));
+</script>
+</body>
+</html>
